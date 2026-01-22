@@ -1,0 +1,49 @@
+<!DOCTYPE html> <!-- Documento HTML -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stiles.css"> <!---<link rel="stylesheet" href="stiles.css">--->
+    <title>TRADUTOR DEVCLUB</title>
+</head> <!-- Cabeçalho da Página -->
+
+<body> <!-- Conteúdo da página -->
+    <div class="caixa-maior">
+
+        <textarea class="input-texto" id="inputTexto" name="inputTexto"></textarea> <!--Caixa de texto para a entrada do usuário-->
+
+        <div class="controle"> <!-- Caixa invisível -->
+
+            <select class="idioma"> <!-- Seleção de Idioma -->
+                <option>Inglês</option>
+                <option>Espanhol</option>
+                <option>Francês</option>
+            </select>
+
+            <button onclick="traduzir()">
+                <!-- source / origem -->
+                <img src="img/traduzir.svg">
+            </button> <!-- Botão para traduzir o texto -->
+            <!-- Botão para traduzir o texto -->
+            <button>
+                <img src="img/microfone.svg">
+            </button>
+
+        </div>
+
+        <div class="resultado">
+            <h3 class="título-tradução">Tradução</h3> <!-- Área para exibir a tradução -->
+            <p class="tradução">A tradução aparecerá aqui...</p>
+        </div>
+
+    </div>
+</body> <!-- Fim do conteúdo da página -->  
+
+<script src="scripts.js">
+
+</script>
+
+
+
+</html>
